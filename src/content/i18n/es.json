@@ -1,0 +1,94 @@
+{
+  "meta": {
+    "lang": "es",
+    "dir": "ltr",
+    "ogLocale": "es_ES",
+    "label": "Español",
+    "title": "noaislop.xyz | tu slop de IA apesta.",
+    "description": "Una página para enviar a quien acaba de publicar slop de IA. No se trata de la IA. Se trata del esfuerzo.",
+    "ogTitle": "tu slop de IA apesta.",
+    "ogDescription": "Alguien te envió este enlace. Por algo será.",
+    "ogImageAlt": "Las palabras «tu slop de IA apesta.» en marcador verde sobre un fondo blanco crudo."
+  },
+  "hero": {
+    "h1": "tu slop de IA apesta.",
+    "subtitle": "en serio."
+  },
+  "definition": {
+    "sectionTitle": "¿Qué es el slop?",
+    "word": "slop",
+    "partOfSpeech": "sustantivo",
+    "text": "Contenido digital de baja calidad, normalmente producido en grandes cantidades con inteligencia artificial.",
+    "source": "Merriam-Webster, palabra del año 2025",
+    "body": [
+      "No todo el contenido hecho con IA es slop. Se convierte en slop cuando nadie puso nada de su parte y se le impone a gente que no lo pidió."
+    ]
+  },
+  "dont": {
+    "sectionTitle": "No hagas esto",
+    "intro": "No es la herramienta. Es cómo la usas.",
+    "stamp": "SLOP",
+    "prompts": [
+      "«hazme un flyer para mi evento»",
+      "«escríbeme un post motivacional de LinkedIn sobre el café de la mañana»",
+      "«genérame un video de un gato que diga buenos días»"
+    ],
+    "lede": "Ok, te ahorraste 3 minutos… pero lo va a sufrir todo el que vea el resultado.",
+    "body": [
+      "Cada post de slop entierra algo que una persona hizo de verdad. Y cuando la gente detecta slop en tu trabajo, ya lee con otros ojos todo lo que publicas, incluso lo bueno."
+    ]
+  },
+  "standards": {
+    "sectionTitle": "Mejor haz esto",
+    "body": [
+      "Usa la IA para hacer borradores, acelerar lo aburrido o probar una idea. Pero pon algo tuyo en lo que publicas."
+    ],
+    "example": {
+      "stamp": "BIEN",
+      "prompt": "«flyer vertical. De fondo, una foto mía (adjunta) del local del año pasado, desaturada. Título grande en naranja, letra condensada sin serifa, alineado a la izquierda, en el tercio inferior. Fecha y dirección en una línea debajo del título.»"
+    },
+    "blocks": [
+      {
+        "title": "Texto:",
+        "text": "La idea es tuya. Releído, reescrito y sin las muletillas de la IA. Puedes defender cada afirmación."
+      },
+      {
+        "title": "Imágenes:",
+        "text": "Un brief de verdad, referencias, un estilo preciso. No una sola línea y lo primero que salga."
+      },
+      {
+        "title": "Video:",
+        "text": "La IA hace un plano que no podías conseguir, dentro de algo que hiciste de verdad."
+      }
+    ]
+  },
+  "test": {
+    "sectionTitle": "Piensa antes de publicar",
+    "items": [
+      "¿Lo leíste todo?",
+      "¿Podrías defenderlo?",
+      "¿Está libre de esa pinta de IA que se nota a kilómetros?"
+    ],
+    "outro": "Tres síes: publica. Si no, es slop."
+  },
+  "emphasis": "Si no pones nada de ti en lo que publicas, ¿por qué deberíamos molestarnos en leerlo?",
+  "share": {
+    "sectionTitle": "Envíaselo a alguien",
+    "domain": "noaislop.xyz",
+    "hint": "haz clic para copiar",
+    "copied": "copiado",
+    "copyLabel": "Copiar noaislop.xyz al portapapeles"
+  },
+  "footer": {
+    "lines": [
+      "Primo espiritual de [nohello.net](https://nohello.net), [dontasktoask.com](https://dontasktoask.com) y [dontpastetheai.com](https://dontpastetheai.com).",
+      "Escrito por un humano, revisado por un humano, defendido por un humano.",
+      "Se agradecen PR y traducciones en [GitHub](https://github.com/eliorpom-cmd/noaislop.xyz)."
+    ],
+    "note": "Nadie dice que no puedas crear. Solo nos gustaría ver qué habrías hecho **tú**."
+  },
+  "languageSwitcher": {
+    "prompt": "¿Prefieres otro idioma?",
+    "label": "Idioma"
+  }
+}
